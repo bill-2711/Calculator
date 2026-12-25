@@ -26,8 +26,9 @@ body {
 .main_calc_screen {
   font-size: 4rem;
   display: flex;
+  padding: 0 2rem;
+  justify-content: flex-end;
   align-items: center;
-  justify-content: right;
   background: #868e9666;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -36,14 +37,16 @@ body {
   box-shadow:
     inset 0 1px 1px rgba(255, 255, 255, 0.2),
     0 4px 15px rgba(0, 0, 0, 0.15);
-  width: 38rem;
   height: 15rem;
+}
+
+.main_calc_screen,
+.main_calc_buttons {
+  width: min(90%, 38rem);
 }
 
 /* User calculator button intereaction */
 .main_calc_buttons {
-  border-radius: 0 0 2rem 2rem;
-  width: 60%;
   padding-top: 1.3rem;
   height: 40rem;
   max-width: 38rem;
@@ -56,16 +59,17 @@ body {
   justify-content: center;
 }
 
-.btn_numbs {
+.digits {
   cursor: pointer;
   background-color: #808080;
   color: #ffffff;
   border: none;
   border-radius: 10rem;
+  font-size: 2.4rem;
 }
 
-.btn_numbs:hover,
-.btn_numbs:active {
+.digits:hover,
+.digits:active {
   background-color: #545454d3;
 }
 
