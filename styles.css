@@ -85,3 +85,7 @@ body {
 .operator:active {
   background-color: #ff9500cf;
 }
+
+#equal_sign {
+  background-color: #ff9500;
+}
