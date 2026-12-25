@@ -59,7 +59,7 @@ body {
   justify-content: center;
 }
 
-.digits {
+.btn_numbs {
   cursor: pointer;
   background-color: #808080;
   color: #ffffff;
@@ -68,8 +68,8 @@ body {
   font-size: 2.4rem;
 }
 
-.digits:hover,
-.digits:active {
+.btn_numbs:hover,
+.btn_numbs:active {
   background-color: #545454d3;
 }
 
@@ -77,11 +77,11 @@ body {
   background-color: grey;
 }
 
-.op {
+.operator {
   background-color: #ff9500;
 }
 
-.op:hover,
-.op:active {
+.operator:hover,
+.operator:active {
   background-color: #ff9500cf;
 }
